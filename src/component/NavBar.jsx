@@ -2,11 +2,11 @@ import React from "react";
 
 export default function NavBar() {
   return (
-    <nav className="relative bg-[#f78e04]">
+    <nav className="relative bg-black border-b border-gray-200">
       <div className="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
         <div className="relative flex h-24 items-center justify-between">
           <div className="absolute inset-y-0 left-0 flex items-center sm:hidden">
-            <button
+            {/* <button
               type="button"
               command="--toggle" 
               commandfor="mobile-menu"
@@ -44,17 +44,17 @@ export default function NavBar() {
                   stroke-linejoin="round"
                 />
               </svg>
-            </button>
+            </button> */}
           </div>
           <div className="flex flex-1 items-center justify-center sm:items-stretch sm:justify-start">
             <div className="flex shrink-0 items-center">
               <img
-                src="https://tailwindcss.com/plus-assets/img/logos/mark.svg?color=indigo&shade=500"
+                src={require("../images/thar logo.png")}
                 alt="Your Company"
-                className="h-8 w-auto"
+                className="h-16 w-auto"
               />
             </div>
-            <div className="hidden sm:ml-6 sm:block">
+            {/* <div className="hidden sm:ml-6 sm:block">
               <div className="flex space-x-4">
                 <a
                   href="/"
@@ -82,9 +82,9 @@ export default function NavBar() {
                   Calendar
                 </a>
               </div>
-            </div>
+            </div> */}
           </div>
-          <div className="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
+          {/* <div className="absolute inset-y-0 right-0 flex items-center pr-2 sm:static sm:inset-auto sm:ml-6 sm:pr-0">
             <button
               type="button"
               className="relative rounded-full p-1 text-gray-400 focus:outline-2 focus:outline-offset-2 focus:outline-indigo-500"
@@ -144,11 +144,11 @@ export default function NavBar() {
                 </a>
               </el-menu>
             </el-dropdown>
-          </div>
+          </div> */}
         </div>
       </div>
 
-      <el-disclosure id="mobile-menu" hidden className="block sm:hidden">
+      {/* <el-disclosure id="mobile-menu" hidden className="block sm:hidden">
         <div className="space-y-1 px-2 pt-2 pb-3">
           <a
             href="/"
@@ -176,7 +176,7 @@ export default function NavBar() {
             Calendar
           </a>
         </div>
-      </el-disclosure>
+      </el-disclosure> */}
     </nav>
   );
 }
